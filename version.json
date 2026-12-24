@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "setup_url": "https://github.com/AhmedRizk12/LinearBuilder-Releases/releases/latest/download/EgyTrade_Linear_Builder_Setup.exe",
+  "version": "1.0.2",
+  "setup_url": "https://raw.githubusercontent.com/AhmedRizk12/LinearBuilder-Releases/main/EgyTrade_Linear_Builder_Setup.exe",
   "exe_url": "https://github.com/AhmedRizk12/LinearBuilder-Releases/releases/latest/download/linear_builder.exe",
   "notes": "Auto-Update, DXF Factory CAD Export with configurable profile width, Free Style & Encrypted Projects."
 }
